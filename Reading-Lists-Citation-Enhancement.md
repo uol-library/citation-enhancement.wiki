@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-This software was written to collect country affiliation data on authors of reading list citations. This is an extension of work done by Imperial College, London. [see ref 1](#ref1)
+This software was written to collect country affiliation data on authors of reading list citations. This is an extension of work done by Imperial College, London. [see ref 1](#references)
 
 Imperial's work used a single source, the Web of Science API Expanded, and retrieved data using DOIs. In our extension, we also included the sources VIAF (stronger than WoS for books) and Scopus (like WoS, article-focused, but also including some books and other resources). We also searched for resources by author and title where no DOI was available.
 

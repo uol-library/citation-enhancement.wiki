@@ -19,8 +19,7 @@ The process could be modified or extended: e.g. the WoS integration could be lef
 Using the software
 ------------------
 
-The software repository is: [https://dev.azure.com/uol-
-support/Reading%20Lists/_git/Citation%20enhancement](https://github.com/uol-library/citation-enhancement)
+The software repository is: https://github.com/uol-library/citation-enhancement
 
 Although written for Leeds, this software could be used by other institutions, provided they use Ex Libris’s Alma and Leganto, and have subscriptions to Elsevier's Scopus and the Web of Science and the WoS API Expanded (a WoS subscription alone is not sufficient).
 

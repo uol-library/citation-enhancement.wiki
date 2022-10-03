@@ -16,6 +16,12 @@ The scripts are written in PHP. API interaction is over https with JSON the pref
 
 The process could be modified or extended: e.g. the WoS integration could be left out if an organisation does not have a subscription to the API; additional integrations with other data sources could be coded in an analagous way to the existing ones; and data could be output in different formats.
 
+Contents
+--------
+
+### Installation
+ - [[1.1 Install configure and run the software]]
+
 Using the software
 ------------------
 

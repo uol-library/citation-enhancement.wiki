@@ -30,10 +30,10 @@ Contents
 ### Data Integrations
 
 * [[2.1 Interaction with Alma and Leganto]]
-* [2.2 Searching the data sources]]
-* [2.3 Author title similarity scores]]
-* [2.4 Data structure in citation files]]
-* [2.5 Encoding and special characters]]
+* [[2.2 Searching the data sources]]
+* [[2.3 Author title similarity scores]]
+* [[2.4 Data structure in citation files]]
+* [[2.5 Encoding and special characters]]
 
 ### Reports
 

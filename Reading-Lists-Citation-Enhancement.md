@@ -43,4 +43,4 @@ Scientometrics 127, 1021–1037 (2022). https://doi.org/10.1007/s11192-021-04231
 plus supplemental materials: https://osf.io/cyj2x/
 2. Country code and name mapping uses data from http://country.io/data/
 
-**Jonathan Hooper, Leeds. May 2022**
+<p style="text-align:right;font-weight:bold;font-style:italic">Jonathan Hooper, Leeds. May 2022</p>

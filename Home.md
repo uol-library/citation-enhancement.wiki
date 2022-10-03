@@ -20,7 +20,28 @@ Contents
 --------
 
 ### Installation
- - [[1.1 Install configure and run the software]]
+
+* [[1.1 Install, configure and run the software]]
+* [[1.2 API keys]]
+* [[1.3 The Individual Scripts]]
+* [[1.4 The batch script]]
+* [[1.5 Error handling]]
+
+### Data Integrations
+
+* [[2.1 Interaction with Alma and Leganto]]
+* [2.2 Searching the data sources]]
+* [2.3 Author title similarity scores]]
+* [2.4 Data structure in citation files]]
+* [2.5 Encoding and special characters]]
+
+### Reports
+
+* [[3.1 Export scripts]]
+* [[3.2 Columns in the reports]]
+* [[3.3 The short report export script]]
+* [[3.4 The long report export script]]
+* [[3.5 Re-run export without re-fetching data]]
 
 Using the software
 ------------------

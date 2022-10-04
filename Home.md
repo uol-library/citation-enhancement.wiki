@@ -1,5 +1,5 @@
-Introduction
-------------
+Reading Lists Citation Enhancement
+----------------------------------
 
 This software was written to collect country affiliation data on authors of reading list citations. This is an extension of work done by Imperial College, London. [(see ref 1)](#references)
 
